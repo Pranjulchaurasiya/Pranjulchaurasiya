@@ -52,6 +52,20 @@ Winner, Gemini & Firebase Buildathon 2025. The OR-Tools solver makes the call, t
 
 ---
 
+## Open Source Contributions
+
+[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--OPENSTACK-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+
+**[Kestra](https://github.com/kestra-io/kestra) — Kestra Hacktober 2026 Winner · 15 Merged PRs (8 Plugin & Code PRs + 7 Blueprints)**
+Shipped end-to-end Java plugins, fixes, and production blueprints across the \kestra-io\ ecosystem:
+- **Plugins & features:** [OpenStack Nova (\plugin-openstack #6\)](https://github.com/kestra-io/plugin-openstack/pull/6), [Lightdash (\plugin-lightdash #11\)](https://github.com/kestra-io/plugin-lightdash/pull/11), [Azure DevOps Pipelines (\plugin-azure #374\)](https://github.com/kestra-io/plugin-azure/pull/374), [Jenkins (\plugin-jenkins #80\)](https://github.com/kestra-io/plugin-jenkins/pull/80)
+- **Fixes & upgrades:** [Cassandra (\plugin-cassandra #154\)](https://github.com/kestra-io/plugin-cassandra/pull/154), [DuckDB Ion (\duckdb-ion #9\)](https://github.com/kestra-io/duckdb-ion/pull/9), [Google Workspace (\plugin-googleworkspace #443\)](https://github.com/kestra-io/plugin-googleworkspace/pull/443), [Sentry (\plugin-sentry #70\)](https://github.com/kestra-io/plugin-sentry/pull/70)
+- **Blueprints:** 7 SRE & observability sentinel flows in \kestra-io/blueprints
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kestra](https://img.shields.io/badge/Kestra-8405FF?style=flat-square&logo=kestra&logoColor=white)
+
+---
+
 ## Also
 
 [Safety-Assured Railway Optimization](https://github.com/Pranjulchaurasiya/safety-assured-railway-optimization): OR-Tools + mCRL2 formal verification
