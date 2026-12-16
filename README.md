@@ -3,7 +3,7 @@
 <p align="center">
   <b>Engineer moving into product · AI products, from PRD to MVP</b><br>
   I pick a real problem, write the PRD, build with AI, ship it, and measure it.<br>
-  🏆 <b>Kestra Hacktober 2026 Winner</b> · 16 merged PRs in <a href="https://github.com/kestra-io">kestra-io</a>
+  🏆 <b>Kestra Hacktober 2026 Winner</b> · 17 merged PRs in <a href="https://github.com/kestra-io">kestra-io</a>
 </p>
 
 <p align="center">
@@ -62,14 +62,15 @@ Winner, Gemini & Firebase Buildathon 2025. The OR-Tools solver makes the call, t
 
 [![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--OPENSTACK-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 [![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-MIGRATION--ASSISTANT-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--LAMBDA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 
-**[Kestra](https://github.com/kestra-io/kestra) — Kestra Hacktober 2026 Winner · 16 Merged PRs (9 Plugin & Code PRs + 7 Blueprints)**<br>
+**[Kestra](https://github.com/kestra-io/kestra) — Kestra Hacktober 2026 Winner · 17 Merged PRs (10 Plugin & Code PRs + 7 Blueprints)**<br>
 Shipped end-to-end Java plugins, fixes, and production blueprints across the `kestra-io` ecosystem:
 
-- **Plugins & features:** [OpenStack Nova (`plugin-openstack #6`)](https://github.com/kestra-io/plugin-openstack/pull/6), [Lightdash (`plugin-lightdash #11`)](https://github.com/kestra-io/plugin-lightdash/pull/11), [Azure DevOps Pipelines (`plugin-azure #374`)](https://github.com/kestra-io/plugin-azure/pull/374), [Jenkins (`plugin-jenkins #80`)](https://github.com/kestra-io/plugin-jenkins/pull/80)
+- **Plugins & features:** [OpenStack Nova (`plugin-openstack #6`)](https://github.com/kestra-io/plugin-openstack/pull/6), [Lightdash (`plugin-lightdash #11`)](https://github.com/kestra-io/plugin-lightdash/pull/11), [Azure DevOps Pipelines (`plugin-azure #374`)](https://github.com/kestra-io/plugin-azure/pull/374), [Lambda GPU Cloud (`plugin-lambda #4`)](https://github.com/kestra-io/plugin-lambda/pull/4), [Jenkins (`plugin-jenkins #80`)](https://github.com/kestra-io/plugin-jenkins/pull/80)
 - **Fixes & upgrades:** [Cassandra (`plugin-cassandra #154`)](https://github.com/kestra-io/plugin-cassandra/pull/154), [DuckDB Ion (`duckdb-ion #9`)](https://github.com/kestra-io/duckdb-ion/pull/9), [Google Workspace (`plugin-googleworkspace #443`)](https://github.com/kestra-io/plugin-googleworkspace/pull/443), [Sentry (`plugin-sentry #70`)](https://github.com/kestra-io/plugin-sentry/pull/70), [Migration Assistant (`migration-assistant #36`)](https://github.com/kestra-io/migration-assistant/pull/36)
 - **Blueprints:** 7 SRE & observability sentinel flows in `kestra-io/blueprints`
-- **In review:** [Lambda GPU Cloud plugin (`plugin-lambda #4`)](https://github.com/kestra-io/plugin-lambda/pull/4) — 13 tasks and triggers for GPU instances, filesystems, SSH keys and capacity alerts
+- **In review:** [CoreWeave (`plugin-coreweave #9`)](https://github.com/kestra-io/plugin-coreweave/pull/9) — CKS clusters, VPCs, kubeconfig and cluster readiness trigger
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Kestra](https://img.shields.io/badge/Kestra-8405FF?style=flat-square&logo=kestra&logoColor=white)
